@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda ET</title>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Tienda ET</div>
+        <nav id="nav-menu">
+            <button onclick="mostrarSeccion('registro')">Crear Cuenta</button>
+            <button onclick="mostrarSeleccion('login')">Ingresar</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="bienvenida" class="oculto">
+            <h2>¡Hola, <span id="nombre-usuario"></span>!</h2>
+            <p>Bienvenidos a tu cuenta. Aqui los productos proximamente</p>
+            <button onclick="cerrarSession()">Cerrar Sesión</button>
+        </section>
+    </main>
+    
+</body>
+</html>
